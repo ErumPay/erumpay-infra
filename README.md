@@ -9,7 +9,7 @@
 
 이룸페이(ErumPay)의 **인프라 단일 소스(Single Source of Truth) 레포지토리**입니다.
 
-13개 마이크로서비스가 올라가는 AWS 인프라 프로비저닝(Terraform)부터 GitOps 배포(Helm + Argo CD), 시크릿 자동화(External Secrets), 데이터베이스 스키마, 관측성·카오스 엔지니어링까지 — 이룸페이를 띄우고 운영하는 데 필요한 모든 구성이 이 레포에 코드로 선언되어 있습니다.
+11개 마이크로서비스가 올라가는 AWS 인프라 프로비저닝(Terraform)부터 GitOps 배포(Helm + Argo CD), 시크릿 자동화(External Secrets), 데이터베이스 스키마, 관측성·카오스 엔지니어링까지 — 이룸페이를 띄우고 운영하는 데 필요한 모든 구성이 이 레포에 코드로 선언되어 있습니다.
 
 ---
 
